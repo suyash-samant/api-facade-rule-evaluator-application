@@ -58,7 +58,7 @@ public class RuleBroadcastProcessFunction extends BroadcastProcessFunction<Aggre
                 }
                 return;
             }
-        }
+        } 
         out.collect("No matching rule for: " + event);
     }
 
